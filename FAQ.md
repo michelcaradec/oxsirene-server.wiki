@@ -1,15 +1,17 @@
 # Foire aux questions
 
-- [Pourquoi une architecture serverless](#pourquoi-une-architecture-serverless)
-- [Pourquoi pas Amazon Web Services](#pourquoi-pas-amazon-web-services)
-- [Quelles sont les pistes d'amélioration](#quelles-sont-les-pistes-dam%C3%A9lioration)
+- [Foire aux questions](#foire-aux-questions)
+  - [Pourquoi une architecture serverless](#pourquoi-une-architecture-serverless)
+  - [Pourquoi pas Amazon Web Services](#pourquoi-pas-amazon-web-services)
+  - [Quelles sont les pistes d'amélioration](#quelles-sont-les-pistes-dam%C3%A9lioration)
 
 ## Pourquoi une architecture serverless
 
-Parmi les nombreux raisons qui militent pour le développement d'une application serverless [1], celles qui ont motivé mon choix sont le fait de se focaliser sur le développement, sans avoir à se soucier du déploiement [2] et du passage à l'échelle (pour peu que les bonnes pratiques soient respectées).
+Parmi les nombreuses raisons qui militent pour le développement d'une application serverless [1], celles qui ont motivé mon choix sont le fait de se focaliser sur le développement, sans avoir à se soucier du déploiement [2], du coût [3] ou du passage à l'échelle (pour peu que les bonnes pratiques soient respectées).
 
 - [1] [Why Serverless?](https://serverless.com/learn/overview/).
 - [2] [You are thinking about serverless costs all wrong | theburningmonk.com](https://theburningmonk.com/2019/01/you-are-thinking-about-serverless-costs-all-wrong/).
+- [3] [Combien coûte une architecture Serverless ?](https://blog.ippon.fr/2019/03/05/combien-coute-une-architecture-serverless/).
 
 ## Pourquoi pas Amazon Web Services
 
